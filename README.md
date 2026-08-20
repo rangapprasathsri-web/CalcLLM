@@ -1069,14 +1069,3 @@ AI Systems
 
 ---
 
-## 📄 License
-
-Add the license of your choice before publishing the repository.
-
-For example:
-
-```text
-MIT License
-```
-
-if you decide to release the project under the MIT License.
